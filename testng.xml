@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+   <parameter name="Username" value="standard_user"/>
+    <parameter name="Password" value="secret_sauce"/>
+    <parameter name="browsername" value="Chrome"/>
+    <listeners>
+        <listener class-name="rerunFailedTestcases.IAnnotationTransformerExample"></listener>
+    </listeners>
+
+    <test verbose="2" preserve-order="true" name="C:/Users/laxmi/IdeaProjects/TestNGDemo">
+        <classes>
+            <class name="rerunFailedTestcases.FailedTestcases"/>
+        </classes>
+    </test>
+</suite>
